@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-motion="on">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Zied Abbassi · Robotics, Simulation, Perception</title>
+    <meta name="description" content="Portfolio of Zied Abbassi, mechatronics engineering student at ENISo. An Unreal Engine robotics simulation platform and a classical visual tracker in C++." />
+    <meta name="theme-color" content="#07090b" />
+    <meta property="og:title" content="Zied Abbassi · Robotics, Simulation, Perception" />
+    <meta property="og:description" content="Building intelligent systems in simulated worlds." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./media/hero/poster.webp" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="./media/hero/poster.webp" media="(min-aspect-ratio: 4/5)" fetchpriority="high" />
+    <link rel="preload" as="image" href="./media/hero/poster-m.webp" media="(max-aspect-ratio: 4/5)" fetchpriority="high" />
+    <script>
+      // Set before first paint, so nothing moves for people who asked for stillness.
+      try {
+        const saved = localStorage.getItem('motion')
+        const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+        document.documentElement.dataset.motion = saved ?? (calm ? 'off' : 'on')
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-CRcA0oT1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C1ldGcFn.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio needs JavaScript. Contact: zied.abbassi@eniso.u-sousse.tn</noscript>
+  </body>
+</html>
